@@ -1,0 +1,284 @@
+[
+    {
+        "id": 1,
+        "aboutContent": {
+            "title": "About the Event",
+            "desp": "The Future of AI: Trends & Innovations is a premier conference bringing together AI pioneers, researchers, and industry leaders to explore cutting-edge advancements in artificial intelligence. Dive into the latest trends, ethical considerations, and transformative technologies shaping the future."
+        },
+        "expect": {
+            "title": "What to Expect?",
+            "list": [
+                "Keynote Sessions - Insights from AI visionaries on the latest breakthroughs",
+                "Panel Discussions - Experts debate the impact of AI across industries",
+                "Live Demonstrations - Experience AI in action with interactive showcases",
+                "Workshops & Training - Hands-on sessions with AI tools and frameworks",
+                "Networking Opportunities - Connect with AI enthusiasts, startups, and investors"
+            ]
+        },
+        "attend": {
+            "title": "Who Should Attend?",
+            "list": [
+                "AI & Tech Enthusiasts",
+                "Data Scientists & Developers",
+                "Business Leaders & Entrepreneurs",
+                "Investors & Innovators"
+            ]
+        },
+        "speakers": {
+            "id": 1,
+            "title": "Speakers",
+            "list": [
+                {
+                    "id": 1,
+                    "name": "Linda Roberts",
+                    "title": "Senior Data Scientist, OpenAI",
+                    "img": "/assets/img/speaker/speaker-member-1.png"
+                },
+                {
+                    "id": 2,
+                    "name": "James Porter",
+                    "title": "Full-Stack Developer, CodeGen",
+                    "img": "/assets/img/speaker/speaker-member-4.png"
+                }
+            ]
+        },
+        "eventOverview": {
+            "desp": "The Future of AI: Trends & Innovations is a premier conference bringing together AI pioneers, researchers, and industry leaders to explore cutting-edge advancements in artificial intelligence. Dive into the latest trends, ethical considerations, and transformative technologies shaping the future."
+        }
+    },
+    {
+        "id": 2,
+        "aboutContent": {
+            "title": "About the Event",
+            "desp": "Blockchain Revolution: Decentralizing the World explores the impact of blockchain technology across industries. Learn from experts about decentralized finance, NFTs, and the future of secure digital transactions."
+        },
+        "expect": {
+            "title": "What to Expect?",
+            "list": [
+                "Expert Panels on Blockchain Use Cases",
+                "NFT Workshops",
+                "Live Demos of Decentralized Apps",
+                "Networking with Blockchain Innovators",
+                "Startup Pitch Sessions"
+            ]
+        },
+        "attend": {
+            "title": "Who Should Attend?",
+            "list": [
+                "Blockchain Developers",
+                "Crypto Enthusiasts",
+                "Investors",
+                "Tech Entrepreneurs"
+            ]
+        },
+        "speakers": {
+            "id": 2,
+            "title": "Speakers",
+            "list": [
+                {
+                    "id": 1,
+                    "name": "Linda Roberts",
+                    "title": "Senior Data Scientist, OpenAI",
+                    "img": "/assets/img/speaker/speaker-member-1.png"
+                },
+                {
+                    "id": 2,
+                    "name": "James Porter",
+                    "title": "Full-Stack Developer, CodeGen",
+                    "img": "/assets/img/speaker/speaker-member-4.png"
+                }
+            ]
+        },
+        "eventOverview": {
+            "desp": "Blockchain Revolution: Decentralizing the World explores the impact of blockchain technology across industries. Learn from experts about decentralized finance, NFTs, and the future of secure digital transactions."
+        }
+    },
+    {
+        "id": 3,
+        "aboutContent": {
+            "title": "About the Event",
+            "desp": "Green Tech Summit focuses on sustainable technology solutions for a cleaner planet. Join environmentalists, engineers, and innovators to discuss renewable energy, smart cities, and eco-friendly innovations."
+        },
+        "expect": {
+            "title": "What to Expect?",
+            "list": [
+                "Talks on Renewable Energy",
+                "Smart City Solutions",
+                "Eco-Innovation Showcases",
+                "Workshops on Sustainability",
+                "Networking with Green Tech Leaders"
+            ]
+        },
+        "attend": {
+            "title": "Who Should Attend?",
+            "list": [
+                "Environmentalists",
+                "Engineers",
+                "Policy Makers",
+                "Tech Innovators"
+            ]
+        },
+        "speakers": {
+            "id": 3,
+            "title": "Speakers",
+            "list": [
+                {
+                    "id": 1,
+                    "name": "Linda Roberts",
+                    "title": "Senior Data Scientist, OpenAI",
+                    "img": "/assets/img/speaker/speaker-member-1.png"
+                },
+                {
+                    "id": 2,
+                    "name": "James Porter",
+                    "title": "Full-Stack Developer, CodeGen",
+                    "img": "/assets/img/speaker/speaker-member-4.png"
+                }
+            ]
+        },
+        "eventOverview": {
+            "desp": "Green Tech Summit focuses on sustainable technology solutions for a cleaner planet. Join environmentalists, engineers, and innovators to discuss renewable energy, smart cities, and eco-friendly innovations."
+        }
+    },
+    {
+        "id": 4,
+        "aboutContent": {
+            "title": "About the Event",
+            "desp": "Cybersecurity Today: Protecting the Digital Age brings together security experts to discuss the latest threats, defense strategies, and the future of digital safety."
+        },
+        "expect": {
+            "title": "What to Expect?",
+            "list": [
+                "Threat Intelligence Briefings",
+                "Hands-on Security Workshops",
+                "Panel Discussions on Cyber Laws",
+                "Live Hacking Demonstrations",
+                "Networking with Security Professionals"
+            ]
+        },
+        "attend": {
+            "title": "Who Should Attend?",
+            "list": [
+                "IT Security Professionals",
+                "Developers",
+                "Business Leaders",
+                "Students"
+            ]
+        },
+        "speakers": {
+            "id": 4,
+            "title": "Speakers",
+            "list": [
+                {
+                    "id": 1,
+                    "name": "Linda Roberts",
+                    "title": "Senior Data Scientist, OpenAI",
+                    "img": "/assets/img/speaker/speaker-member-1.png"
+                },
+                {
+                    "id": 2,
+                    "name": "James Porter",
+                    "title": "Full-Stack Developer, CodeGen",
+                    "img": "/assets/img/speaker/speaker-member-4.png"
+                }
+            ]
+        },
+        "eventOverview": {
+            "desp": "Cybersecurity Today: Protecting the Digital Age brings together security experts to discuss the latest threats, defense strategies, and the future of digital safety."
+        }
+    },
+    {
+        "id": 5,
+        "aboutContent": {
+            "title": "About the Event",
+            "desp": "HealthTech Innovations explores the intersection of healthcare and technology. Discover how AI, IoT, and data analytics are transforming patient care and medical research."
+        },
+        "expect": {
+            "title": "What to Expect?",
+            "list": [
+                "Talks on AI in Healthcare",
+                "Medical Device Demos",
+                "Workshops on Health Data Analytics",
+                "Networking with HealthTech Startups",
+                "Panel Discussions with Doctors & Engineers"
+            ]
+        },
+        "attend": {
+            "title": "Who Should Attend?",
+            "list": [
+                "Healthcare Professionals",
+                "Tech Developers",
+                "Researchers",
+                "Investors"
+            ]
+        },
+        "speakers": {
+            "id": 5,
+            "title": "Speakers",
+            "list": [
+                {
+                    "id": 1,
+                    "name": "Linda Roberts",
+                    "title": "Senior Data Scientist, OpenAI",
+                    "img": "/assets/img/speaker/speaker-member-1.png"
+                },
+                {
+                    "id": 2,
+                    "name": "James Porter",
+                    "title": "Full-Stack Developer, CodeGen",
+                    "img": "/assets/img/speaker/speaker-member-4.png"
+                }
+            ]
+        },
+        "eventOverview": {
+            "desp": "HealthTech Innovations explores the intersection of healthcare and technology. Discover how AI, IoT, and data analytics are transforming patient care and medical research."
+        }
+    },
+    {
+        "id": 6,
+        "aboutContent": {
+            "title": "About the Event",
+            "desp": "EdTech Forward: Learning in the Digital Era brings educators and technologists together to discuss the future of education, e-learning platforms, and digital classrooms."
+        },
+        "expect": {
+            "title": "What to Expect?",
+            "list": [
+                "Keynotes on Digital Learning",
+                "Workshops on EdTech Tools",
+                "Panel Discussions with Educators",
+                "Startup Showcases",
+                "Networking with EdTech Innovators"
+            ]
+        },
+        "attend": {
+            "title": "Who Should Attend?",
+            "list": [
+                "Teachers",
+                "EdTech Developers",
+                "School Administrators",
+                "Students"
+            ]
+        },
+        "speakers": {
+            "id": 6,
+            "title": "Speakers",
+            "list": [
+                {
+                    "id": 1,
+                    "name": "Linda Roberts",
+                    "title": "Senior Data Scientist, OpenAI",
+                    "img": "/assets/img/speaker/speaker-member-1.png"
+                },
+                {
+                    "id": 2,
+                    "name": "James Porter",
+                    "title": "Full-Stack Developer, CodeGen",
+                    "img": "/assets/img/speaker/speaker-member-4.png"
+                }
+            ]
+        },
+        "eventOverview": {
+            "desp": "EdTech Forward: Learning in the Digital Era brings educators and technologists together to discuss the future of education, e-learning platforms, and digital classrooms."
+        }
+    }
+]

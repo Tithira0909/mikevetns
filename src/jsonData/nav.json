@@ -1,0 +1,64 @@
+[
+    {
+        "title": "Home",
+        "path": "/",
+        "submenu": [
+            {
+                "title": "Creative Event",
+                "path": "/"
+            },
+            {
+                "title": "Online Event",
+                "path": "/online-conference?h=type-2"
+            },
+            {
+                "title": "Educational Event",
+                "path": "/educational-conference?h=type-3"
+            }
+        ]
+    },
+    {
+        "title": "Pages",
+        "path": "#",
+        "submenu": [
+            {
+                "title": "About",
+                "path": "/about-us"
+            },
+            {
+                "title": "Services",
+                "path": "/services"
+            },
+            {
+                "title": "FAQ",
+                "path": "/faq"
+            },
+            {
+                "title": "Coming Soon",
+                "path": "/coming-soon"
+            },
+            {
+                "title": "404 Page",
+                "path": "/404"
+            }
+        ]
+    },
+    {
+        "title": "Events",
+        "path": "/events",
+        "submenu": [
+            {
+                "title": "Event",
+                "path": "/events"
+            },
+            {
+                "title": "Event Grid",
+                "path": "/events-grid"
+            }
+        ]
+    },
+    {
+        "title": "Contact",
+        "path": "/contact-us"
+    }
+]

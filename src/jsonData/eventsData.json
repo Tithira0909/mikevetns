@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "image": "/assets/img/events/event-1.png",
+        "title": "The Future of AI Trends & Innovations",
+        "location": "Main Auditorium, TechHub Event Center",
+        "date": "March 15, 2025",
+        "time": "10:00 AM – 12:00 PM",
+        "stock": "In Stock"
+    },
+    {
+        "id": 2,
+        "image": "/assets/img/events/event-2.png",
+        "title": "Cybersecurity Protecting Data & Privacy",
+        "location": "Room A2, TechHub Event Center",
+        "date": "March 17, 2025",
+        "time": "2:00 PM – 3:30 PM",
+        "stock": "In Stock"
+    },
+    {
+        "id": 3,
+        "image": "/assets/img/events/event-3.png",
+        "title": "Blockchain & Web3 Beyond Cryptocurrency",
+        "location": "Innovation Stage, TechHub Event Center",
+        "date": "March 03, 2025",
+        "time": "11:00 AM – 12:30 PM",
+        "stock": "In Stock"
+    },
+    {
+        "id": 4,
+        "image": "/assets/img/events/event-4.png",
+        "title": "Global Leadership Business Summit",
+        "location": "Auditorium, Tech Event Center, New York, USA",
+        "date": "March 15, 2025",
+        "time": "10:00 AM – 12:00 PM",
+        "stock": "In Stock"
+    },
+    {
+        "id": 5,
+        "image": "/assets/img/events/event-5.png",
+        "title": "Marketing & Branding Expo",
+        "location": "TechHub Event Center, London, UK",
+        "date": "March 17, 2025",
+        "time": "2:00 PM – 3:30 PM",
+        "stock": "In Stock"
+    },
+    {
+        "id": 6,
+        "image": "/assets/img/events/event-6.png",
+        "title": "Startup & Investment Summit",
+        "location": "Innovation Stage, TechHub Center, Dubai, UAE",
+        "date": "March 03, 2025",
+        "time": "11:00 AM – 12:30 PM",
+        "stock": "In Stock"
+    }
+]

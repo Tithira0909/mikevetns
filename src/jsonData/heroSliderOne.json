@@ -1,0 +1,47 @@
+[
+    {
+        "title": [
+            "Colombo",
+            "Night-life"
+        ],
+        "image": "assets/img/hero/creative-conference.png",
+        "speaker": {
+            "name": "MIK",
+            "role": "Events & Media",
+            "avatar": "assets/img/hero/avatar.png"
+        },
+        "date": "Mar 25",
+        "time": "2025 . 10.00AM",
+        "location": "No 5/1/2, Galle Road, Panadura"
+    },
+    {
+        "title": [
+            "Creative",
+            "Events"
+        ],
+        "image": "assets/img/hero/creative-conference-two.png",
+        "speaker": {
+            "name": "MIK",
+            "role": "Events & Media",
+            "avatar": "assets/img/hero/avatar.png"
+        },
+        "date": "Mar 25",
+        "time": "2025 . 10.00AM",
+        "location": "No 5/1/2, Galle Road, Panadura"
+    },
+    {
+        "title": [
+            "Outdoor",
+            "Events"
+        ],
+        "image": "assets/img/hero/creative-conference-three.png",
+        "speaker": {
+            "name": "MIK",
+            "role": "Events & Media",
+            "avatar": "assets/img/hero/avatar.png"
+        },
+        "date": "Mar 25",
+        "time": "2025 . 10.00AM",
+        "location": "No 5/1/2, Galle Road, Panadura"
+    }
+]

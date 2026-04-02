@@ -1,0 +1,39 @@
+[
+    {
+        "id": 1,
+        "collapseId": "collapseOne",
+        "question": "1. How can I register for an event?",
+        "answer": "You can register for an event by visiting our official event page. Choose the event you're interested in, click on the registration button, fill out your details, and submit the form. After registration, you will receive a confirmation email with event details and a digital ticket.",
+        "defaultOpen": true
+    },
+    {
+        "id": 2,
+        "collapseId": "collapseTwo",
+        "question": "2. Are tickets refundable if I can’t attend?",
+        "answer": "Yes, tickets are refundable under specific conditions. If you cancel at least 7 days before the event, you will receive a full refund. For cancellations made less than 7 days before the event, partial refunds may apply. Please refer to our refund policy for detailed information."
+    },
+    {
+        "id": 3,
+        "collapseId": "collapseThree",
+        "question": "3. Will there be networking opportunities?",
+        "answer": "Absolutely! Our events include dedicated networking sessions, breakout rooms, and post-event meetups where attendees can interact with speakers, sponsors, and fellow participants to exchange ideas and build professional connections."
+    },
+    {
+        "id": 4,
+        "collapseId": "collapseFour",
+        "question": "4. Do you offer virtual or hybrid event options?",
+        "answer": "Yes, we offer both virtual and hybrid formats for most of our events. You can attend virtually through live-streaming platforms with interactive features such as Q&A, polls, and live chat. Hybrid events allow you to choose between in-person and virtual participation based on your preference."
+    },
+    {
+        "id": 5,
+        "collapseId": "collapseFive",
+        "question": "5. Can I become a speaker at one of your events?",
+        "answer": "Yes, we welcome speaker applications from professionals, educators, and industry leaders. If you have valuable insights to share, please submit your speaker proposal through our website. Our team will review your application and contact you with further steps if selected."
+    },
+    {
+        "id": 6,
+        "collapseId": "collapseSix",
+        "question": "6. Is there a dress code for the events?",
+        "answer": "Our events generally follow a business casual dress code unless specified otherwise in the event details. For formal conferences, we recommend professional attire. You’ll be notified in advance if a specific theme or dress code is required for any particular session or activity."
+    }
+]
